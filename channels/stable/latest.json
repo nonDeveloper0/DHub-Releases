@@ -1,0 +1,17 @@
+{
+    "updatekit":  {
+                      "schema":  1,
+                      "kind":  "app"
+                  },
+    "version":  "0.2.0",
+    "notes":  "DHub 0.2.0 - signed product catalog and in-app updates.",
+    "pub_date":  "2026-12-22T08:40:08Z",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "format":  "nsis-setup",
+                                             "sha256":  "9983a817cffe325b8758b18a26cab615b99e6d63aca48a9d5f7711c8678e44ed",
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNkFIM2NSRWlnL1Q1Z243a2VOOTVkN3lDZERJWVRjSzQ2YVp5anR6UUNWN3BremVwRldPMjFkMURZMFdrRFlnVVhOcUVSSVQrQnRtTVpkNzRmQXY3RCtJd2doaTFwMmcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTI4NzQ2CWZpbGU6REh1Yl8wLjIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjAKRnQrd0s0SzBGQlE3QWJOTW5HRzh5dytZT1JiOXY4enN3eUc3SGl1a3RWaFpYcGxOdmV2bEhCc2VyaHVBV1VNR0p6WkFQRzNOY1RNM1VHNTl6SlovQnc9PQo=",
+                                             "url":  "https://api.github.com/repos/nonDeveloper0/DHub-Releases/releases/assets/920511417"
+                                         }
+                  }
+}
