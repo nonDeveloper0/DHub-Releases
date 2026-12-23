@@ -3,15 +3,15 @@
                       "schema":  1,
                       "kind":  "app"
                   },
-    "version":  "0.2.2",
-    "notes":  "Prism UI, improved filters and product summaries, NSIS and MSI installer support.",
-    "pub_date":  "2026-12-23T00:32:44Z",
+    "version":  "0.2.3",
+    "notes":  "Animated Prism product previews for DHBIMWATER, NXKit and DHBoost. Improved pause and reduced-motion behavior.",
+    "pub_date":  "2026-12-23T02:34:09Z",
     "platforms":  {
                       "windows-x86_64":  {
                                              "format":  "nsis-setup",
-                                             "sha256":  "e348db0be467ab92c49be06df53b1898ac183ca858e45d3c465ad01306214859",
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNkFIM2NSRWlnL1daK29oSUVOMFpuZ1I5V0Y4cm12Y0hpZWFqWS9WNHJlTG9hdEIwZS9WTGJGK2VNY2tLREkxVHVEcVRyOXJOT3R5anFBdXE0NXVocTQ1ekRXRWE2d1FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTg1ODcwCWZpbGU6REh1Yl8wLjIuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjIKclE3YW9VeVZFMGJhNDBxV2dsVmxDVDgybGptZTlEdlU3SGVGZDBLYk5YYy8wb1c2Wm9TaEd0RVVaNnpIOVlZRW5JQ21aMkFQOWIyNVlZeE12NE1zQWc9PQo=",
-                                             "url":  "https://api.github.com/repos/nonDeveloper0/DHub-Releases/releases/assets/924798548"
+                                             "sha256":  "3dc98b6428d487486e84e4c626c789f46aa10f3b8d0b797c715f0253f4839e2d",
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNkFIM2NSRWlnL1F6ay9rUW5YUGw3WUw2ZmthTTRaUHgrQkdQQkhiRll2MlJld09FS2IvMVVIVVpiaktxZkx2VjR2QnZRME1zK2dzSkM3bW9RTXZtdXBYSzNJZzNseXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTkzMTc4CWZpbGU6REh1Yl8wLjIuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjMKY1FNWjlLYWJLZjR4SmhEeHI3RVRvdnNreU1TM2tVd3hWT3p3VVhXcUxOYkVvNHhmSlUrajNzTjFWanFwcmorait4ZXpRQ0RGRHE1Q0JDMGg2SnNrQlE9PQo=",
+                                             "url":  "https://api.github.com/repos/nonDeveloper0/DHub-Releases/releases/assets/925292213"
                                          }
                   }
 }
