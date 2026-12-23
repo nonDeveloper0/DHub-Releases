@@ -3,15 +3,15 @@
                       "schema":  1,
                       "kind":  "app"
                   },
-    "version":  "0.2.1",
-    "notes":  "DHub 0.2.1 - signed product catalog and in-app updates.",
-    "pub_date":  "2026-12-22T08:44:29Z",
+    "version":  "0.2.2",
+    "notes":  "Prism UI, improved filters and product summaries, NSIS and MSI installer support.",
+    "pub_date":  "2026-12-23T00:32:44Z",
     "platforms":  {
                       "windows-x86_64":  {
                                              "format":  "nsis-setup",
-                                             "sha256":  "704bbb57a415e8bc24a57c1074179d60bae3d5557ec02ced56d18af69676409b",
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNkFIM2NSRWlnL2JETTAyK3lIQUdVV3ZleERyLzZ2TVlSbFMwMUppSTlSNDlPczg2VDlUMytVRUtrWi9YbHJEeHJnSzA3YkhVYjI0SmhrVWRnYitmQ2d1eUZ3eWkzblFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTI5MDI1CWZpbGU6REh1Yl8wLjIuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjEKQUVpUkVGSy81eVA1SzZUMTFrbGlIa3FCWFlsdkYxMzNKbnF0aHNZNEdjVmFXdTBMZHNOT1FsSjN5ZG9KWUhFZTBQS0Fjby9FZHc0R3hhaTlMQU9mQVE9PQo=",
-                                             "url":  "https://api.github.com/repos/nonDeveloper0/DHub-Releases/releases/assets/920530869"
+                                             "sha256":  "e348db0be467ab92c49be06df53b1898ac183ca858e45d3c465ad01306214859",
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNkFIM2NSRWlnL1daK29oSUVOMFpuZ1I5V0Y4cm12Y0hpZWFqWS9WNHJlTG9hdEIwZS9WTGJGK2VNY2tLREkxVHVEcVRyOXJOT3R5anFBdXE0NXVocTQ1ekRXRWE2d1FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTg1ODcwCWZpbGU6REh1Yl8wLjIuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjIKclE3YW9VeVZFMGJhNDBxV2dsVmxDVDgybGptZTlEdlU3SGVGZDBLYk5YYy8wb1c2Wm9TaEd0RVVaNnpIOVlZRW5JQ21aMkFQOWIyNVlZeE12NE1zQWc9PQo=",
+                                             "url":  "https://api.github.com/repos/nonDeveloper0/DHub-Releases/releases/assets/924798548"
                                          }
                   }
 }
