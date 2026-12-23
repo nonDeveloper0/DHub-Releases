@@ -18,7 +18,7 @@ permissions:
 
 jobs:
   dispatch:
-    if: github.repository == 'nonDeveloper0/DHub-Releases' && github.event.repository.private == true && github.ref == 'refs/heads/main'
+    if: github.repository == 'nonDeveloper0/DHub-Releases' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 2
     steps:
