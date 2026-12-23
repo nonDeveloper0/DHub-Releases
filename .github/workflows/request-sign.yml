@@ -1,0 +1,29 @@
+name: Request catalog signing
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - signing/requests/*.json
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  dispatch:
+    if: github.repository == 'nonDeveloper0/DHub-Releases' && github.event.repository.private == true && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Dispatch trusted signer queue
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.DHUB_SIGNER_DISPATCH }}
+        run: |
+          set -euo pipefail
+          set +x
+          test "$GITHUB_REPOSITORY" = 'nonDeveloper0/DHub-Releases'
+          test "$GITHUB_REF" = 'refs/heads/main'
+          test -n "$GH_TOKEN" || { echo 'DHUB_SIGNER_DISPATCH is required (fine-grained Actions write on nonDeveloper0/DHub-Signer)'; exit 1; }
+          gh api -X POST /repos/nonDeveloper0/DHub-Signer/actions/workflows/catalog-sign.yml/dispatches -f ref=main -f 'inputs[mode]=queue'
