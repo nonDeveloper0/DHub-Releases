@@ -3,18 +3,19 @@
 [처음 설치](#처음-설치) · [업데이트](#업데이트) · [릴리스 종류](#릴리스-종류) · [관리자 권한 요청](#관리자-권한-요청) · [전체 릴리스](https://github.com/nonDeveloper0/DHub-Releases/releases)
 
 > [!NOTE]
-> DHub-Releases는 공개 저장소입니다. 게시된 릴리스와 설치 파일은 GitHub 로그인 없이 내려받을 수 있습니다. DHub 0.2.5에서는 GitHub CLI를 설치할 필요가 없습니다.
+> DHub-Releases는 공개 저장소입니다. 게시된 릴리스와 설치 파일은 GitHub 로그인 없이 내려받을 수 있습니다. DHub 0.2.6에서는 GitHub CLI를 설치할 필요가 없습니다.
 
 ## 처음 설치
 
-회사 소프트웨어 배포 플랫폼에 DHub가 있으면 해당 플랫폼에서 먼저 설치하세요. 제공되지 않으면 [DHub 0.2.5 Windows x64 설치기 다운로드](https://github.com/nonDeveloper0/DHub-Releases/releases/download/dhub-v0.2.5/DHub_0.2.5_x64-setup.exe)를 선택하세요.
+회사 소프트웨어 배포 플랫폼에 DHub가 있으면 해당 플랫폼에서 먼저 설치하세요. 제공되지 않으면 [DHub 0.2.6 Windows x64 설치기 다운로드](https://github.com/nonDeveloper0/DHub-Releases/releases/download/dhub-v0.2.6/DHub_0.2.6_x64-setup.exe)를 선택하세요.
 
-[0.2.5 릴리스](https://github.com/nonDeveloper0/DHub-Releases/releases/tag/dhub-v0.2.5)에서 설치기와 업데이트 서명 파일을 확인할 수 있습니다. 설치할 때는 `DHub_0.2.5_x64-setup.exe`만 실행하세요.
+[0.2.6 릴리스](https://github.com/nonDeveloper0/DHub-Releases/releases/tag/dhub-v0.2.6)에서 설치기와 업데이트 서명 파일을 확인할 수 있습니다. 설치할 때는 `DHub_0.2.6_x64-setup.exe`만 실행하세요.
 
 ## 업데이트
 
 - **0.2.4 사용자**는 설정에서 DHub 업데이트를 확인하고 **설치 후 다시 시작**을 선택하세요.
 - **0.2.5부터** 새 버전이 있으면 상단에 **DHub 업데이트** 버튼이 표시됩니다. 개별 제품은 제품 목록에서 업데이트하세요.
+- **0.2.6부터** 설치 시 현재 DHub를 가리키는 기존 바탕화면·시작 메뉴·작업 표시줄 바로 가기의 아이콘을 갱신합니다. 업데이트 버튼이 표시되지 않으면 위의 설치 파일을 실행하세요.
 
 ## 창 닫기와 종료
 
