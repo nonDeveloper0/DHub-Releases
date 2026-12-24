@@ -7,9 +7,9 @@
 
 ## 처음 설치
 
-회사 소프트웨어 배포 플랫폼에 DHub가 있으면 해당 플랫폼에서 먼저 설치하세요. 제공되지 않으면 [DHub 0.2.9 Windows x64 설치기 다운로드](https://github.com/nonDeveloper0/DHub-Releases/releases/download/dhub-v0.2.9/DHub_0.2.9_x64-setup.exe)를 선택하세요.
+회사 소프트웨어 배포 플랫폼에 DHub가 있으면 해당 플랫폼에서 먼저 설치하세요. 제공되지 않으면 [DHub 0.2.10 Windows x64 설치기 다운로드](https://github.com/nonDeveloper0/DHub-Releases/releases/download/dhub-v0.2.10/DHub_0.2.10_x64-setup.exe)를 선택하세요.
 
-[0.2.9 릴리스](https://github.com/nonDeveloper0/DHub-Releases/releases/tag/dhub-v0.2.9)에서 설치기와 업데이트 서명 파일을 확인할 수 있습니다. 설치할 때는 `DHub_0.2.9_x64-setup.exe`만 실행하세요.
+[0.2.10 릴리스](https://github.com/nonDeveloper0/DHub-Releases/releases/tag/dhub-v0.2.10)에서 설치기와 업데이트 서명 파일을 확인할 수 있습니다. 설치할 때는 `DHub_0.2.10_x64-setup.exe`만 실행하세요.
 
 ## 업데이트
 
