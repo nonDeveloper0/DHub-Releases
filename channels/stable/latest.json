@@ -3,15 +3,15 @@
                       "schema":  1,
                       "kind":  "app"
                   },
-    "version":  "0.2.7",
-    "notes":  "0.2.7부터 새 버전이 있으면 검색창 위에 업데이트 알림 바가 나타납니다. 최신 버전에서는 알림 바가 사라집니다. 개별 제품의 업데이트는 제품 목록에서 진행하세요.",
-    "pub_date":  "2026-12-24T02:32:30Z",
+    "version":  "0.2.8",
+    "notes":  "목록과 표를 통합하고 추천 도구가 8초마다 자동 전환되도록 개선했습니다. 배포 관리에서 등록 정보만 수정하거나 애드인, 데스크톱 앱, 웹을 등록할 수 있습니다. 배포 관리자는 게시 전에 0.2.8로 업데이트해 주세요.",
+    "pub_date":  "2026-12-24T03:59:10Z",
     "platforms":  {
                       "windows-x86_64":  {
                                              "format":  "nsis-setup",
-                                             "sha256":  "aa46eead50d2828757e9b28adcb67657ebdb52c899c1f883eab5e8ad465618da",
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNkFIM2NSRWlnL1hvSlR6cHFRemlKZ2R5QmhmNWt1VHFWVUlkcmlPcjEyTmdiaXpGOUVua3JRdXllNWtQMThCUWJHS1RHemZId2FENHNZR1dSSm1HVmF3LzVKWkxQd3dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDc5Mzg4CWZpbGU6REh1Yl8wLjIuN194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjcKSUMyRWw0Y1RSdm9WUEtwS1NEZ3hOaXpUQU5qOFlTb2JMaC9zbFlodWlOcEdYVkYzWHpvZkZOY1NlUi9RczFWNjU5WGV6ZVM2YnZvbWVPQ3lSNlI2RGc9PQo=",
-                                             "url":  "https://api.github.com/repos/nonDeveloper0/DHub-Releases/releases/assets/931860173"
+                                             "sha256":  "62e9e9cd73802e847c6bfd2a30abb553f1233ef7ea23d73c9738f116f24c563c",
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNkFIM2NSRWlnL2J3VWhIdjllbEVIVXFTYTVRaXRuOGhrYUs0VFV5dmR2cC9OU0VEeEdxTnQ2RXhyWksvWk1EeWFtRmF1S1RTbWxPZnlXUGRxYlJSMlc0ckdUazBOaEFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDg0NjgyCWZpbGU6REh1Yl8wLjIuOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjgKelR0WFFlcEUxN00velp2TzB1MnJ2NXhxNWxBWStDeDQwenpkSFR1L3dlNkI4MjkzTTRyRG9jRmY3Qjl3SmhpQzRkaldKditObHdhalRYUTFEZkUrRFE9PQo=",
+                                             "url":  "https://api.github.com/repos/nonDeveloper0/DHub-Releases/releases/assets/932206890"
                                          }
                   }
 }
