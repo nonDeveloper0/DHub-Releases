@@ -3,15 +3,15 @@
                       "schema":  1,
                       "kind":  "app"
                   },
-    "version":  "0.2.6",
-    "notes":  "Windows 바로 가기 로고 갱신, 제품별 두 글자 아이콘과 중복 없는 자동 추천, 설정의 업데이트 표시 개선",
-    "pub_date":  "2026-12-24T02:16:21Z",
+    "version":  "0.2.7",
+    "notes":  "0.2.7부터 새 버전이 있으면 검색창 위에 업데이트 알림 바가 나타납니다. 최신 버전에서는 알림 바가 사라집니다. 개별 제품의 업데이트는 제품 목록에서 진행하세요.",
+    "pub_date":  "2026-12-24T02:32:30Z",
     "platforms":  {
                       "windows-x86_64":  {
                                              "format":  "nsis-setup",
-                                             "sha256":  "4d3aa89c0e87fb9db8940e94a1c5a5624e42378768b4dc59803734d24b8e6f9e",
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNkFIM2NSRWlnL1VqSzJ4UHQzNlZRVHlveU01UkxVQWhWWHQ0NXBuUFZWWkdrRzJoWWoxTzhQaHd4Mm9IVndubkkxL2NkRkZOQXZQYWMyVGlVTjN1bUIzcHZXUzR4b3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDc4Mzk3CWZpbGU6REh1Yl8wLjIuNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjYKV2p2Wmxld2FDQjg0WDNBbnc1d0RmNjk0NVcvKzJWRW1pdmp6WjdSc0g5bjlka1UvQ0ZzWHBlMWtoOVM5dld5VVBINHdha1A2L0NJRmk4djZFNjUyQmc9PQo=",
-                                             "url":  "https://api.github.com/repos/nonDeveloper0/DHub-Releases/releases/assets/931791147"
+                                             "sha256":  "aa46eead50d2828757e9b28adcb67657ebdb52c899c1f883eab5e8ad465618da",
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNkFIM2NSRWlnL1hvSlR6cHFRemlKZ2R5QmhmNWt1VHFWVUlkcmlPcjEyTmdiaXpGOUVua3JRdXllNWtQMThCUWJHS1RHemZId2FENHNZR1dSSm1HVmF3LzVKWkxQd3dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDc5Mzg4CWZpbGU6REh1Yl8wLjIuN194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjcKSUMyRWw0Y1RSdm9WUEtwS1NEZ3hOaXpUQU5qOFlTb2JMaC9zbFlodWlOcEdYVkYzWHpvZkZOY1NlUi9RczFWNjU5WGV6ZVM2YnZvbWVPQ3lSNlI2RGc9PQo=",
+                                             "url":  "https://api.github.com/repos/nonDeveloper0/DHub-Releases/releases/assets/931860173"
                                          }
                   }
 }
