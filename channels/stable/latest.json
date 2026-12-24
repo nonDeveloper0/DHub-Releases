@@ -3,15 +3,15 @@
                       "schema":  1,
                       "kind":  "app"
                   },
-    "version":  "0.2.4",
-    "notes":  "Submit NSIS or MSI installers without signing in. The owner can review requests and publish approved programs in DHub. Invited publishers retain direct publishing access. Improved offline recovery and installer validation.",
-    "pub_date":  "2026-12-24T00:35:14Z",
+    "version":  "0.2.5",
+    "notes":  "DHub 로고와 목록·표 화면을 개선하고, 제품 정보 메뉴가 잘리던 문제를 해결했습니다. 새 DHub 버전이 있으면 상단에 업데이트 버튼이 표시됩니다. X를 누르면 창이 트레이로 숨겨집니다. 아이콘을 클릭하면 다시 열리고, 오른쪽 클릭 후 DHub 종료를 선택하면 완전히 종료됩니다.",
+    "pub_date":  "2026-12-24T01:22:49Z",
     "platforms":  {
                       "windows-x86_64":  {
                                              "format":  "nsis-setup",
-                                             "sha256":  "d41e6e5be9455f6e4897e810ac91eb4cf48bbd0937b71387f5dcf6952a1b23e6",
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNkFIM2NSRWlnL2VOQTFHWnpaOFp2c0xyRWlMK1lBVnhGMWlydTg1TkdOZkh1TUF5ZUY0d05aOFFyV2FKNS9yN0FaSUp3eTUzZjlLT3dBbkQxMW9HVTJPZ282RTFwOFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDcyNDY3CWZpbGU6REh1Yl8wLjIuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjQKSERKME1lY2MwMWRKY05GNE1XcXFPNGFFR1N1NUVBMW5oY1FacDBqaGFjYS81SXNRVzdaRWtNNThiOVRlTVJ1dUxoM1plRVR5R0FFaVIrbzU3OUZkREE9PQo=",
-                                             "url":  "https://api.github.com/repos/nonDeveloper0/DHub-Releases/releases/assets/931378842"
+                                             "sha256":  "50a1721179d82fec08f559862f14ea4a1d1a5f32e91ec3c8c61d3597cba3afdf",
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSNkFIM2NSRWlnL1pnTldlRkhZa3NjVDJ1WkpFN1EraTQ0cS9ZZWZaRDN4aGdpNGthRFJWenJ1ZDJISERMNTJJeis5TXovVUlHdERHWmc5bDJpZ2JwZE1DN0hvL280UFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDc1Mjg4CWZpbGU6REh1Yl8wLjIuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjUKVldERWNFQUhNTkM4YVBNdkxjdXZNOEJWUUJRVE5CTTlRdjBURE1ic2FvcHlyV1FESk1vWFJvMUNNTUJzUEdBSzcwVDBXSkF6cS9BN1hubVAxaWZjQVE9PQo=",
+                                             "url":  "https://api.github.com/repos/nonDeveloper0/DHub-Releases/releases/assets/931570931"
                                          }
                   }
 }
